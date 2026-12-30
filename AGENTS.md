@@ -9,6 +9,7 @@ A TypeScript client for the UVP-Verbund portal. See [README.md](README.md) for i
 | Install | `npm ci` |
 | Check a change | `npm run verify` |
 | Test against the real portal, only after changes in `src/` | `npm run test:live` |
+| Release a version, only when the user asks | `npm run release <patch\|minor\|major>` |
 
 ## Rules
 
