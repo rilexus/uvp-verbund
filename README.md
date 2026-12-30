@@ -9,10 +9,10 @@ Requires Node.js 22.12 or later.
 The package installs from GitHub and builds itself during the installation:
 
 ```sh
-npm install github:rilexus/uvp-verbund
+npm install github:rilexus/uvp-verbund#v0.1.1
 ```
 
-With pnpm, first add `uvp-verbund` to `pnpm.onlyBuiltDependencies` in your project's `package.json`, and then run `pnpm add github:rilexus/uvp-verbund`.
+With pnpm, first add `uvp-verbund` to `pnpm.onlyBuiltDependencies` in your project's `package.json`, and then run `pnpm add github:rilexus/uvp-verbund#v0.1.1`.
 
 ## Usage
 
