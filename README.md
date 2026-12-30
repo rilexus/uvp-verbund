@@ -65,3 +65,7 @@ const procedure = await client.get("901736a8-7455-41c4-92cd-2bd9eecc050a");
 npm run verify      # type check, offline tests, and build
 npm run test:live   # sends a few requests to the portal
 ```
+
+## License
+
+[MIT](LICENSE). The license covers this code, not the portal's data.
